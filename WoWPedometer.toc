@@ -1,0 +1,8 @@
+## Interface: 30100
+## Title: WoWPedometer
+## Notes: This AddOn will calculate total distance traveled by the player in Yards, the number of steps taken in that distance, and the theoretical calories burned durning travel.
+## Author: Zenas Bellace
+## Version: 1.0
+
+WoWPedometer.lua
+WoWPedometer.xml
